@@ -1,5 +1,5 @@
 //ye Promise.race([]) ek array as arrgument leta hai or dekh tha hai kis server se data pehle aa raha hai 
-//or bus ussi server ke data dikha tha hai baki server ke request khud hi terminate kkar deta hai 
+//or bus ussii server ke data dikha tha hai baki server ke request khud hi terminate kkar deta hai 
 let p1=new Promise((reslove,reject)=>{
   reslove("done1")
 })
