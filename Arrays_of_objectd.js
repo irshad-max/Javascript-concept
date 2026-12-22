@@ -21,7 +21,7 @@ for(x of user){
 
 // give direct objects and index and it is 
 // easy way to access arrays of object
-// but ye foreavh objects pe ek ek karta rehta hai
+// but ye foreach objects pe ek ek karta rehta hai
 user.forEach((x)=>{
     console.log(x.name)
 }) 
